@@ -1,0 +1,14 @@
+{
+  "name": "quiet-links",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/mock.js",
+    "lint": "web-ext lint --source-dir src",
+    "build": "python3 scripts/build.py"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.58.0",
+    "web-ext": "^10.0.0"
+  }
+}

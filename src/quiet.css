@@ -1,0 +1,6 @@
+/* Sheets still builds its link pop-up, so its shortcuts keep working. We only stop it being seen or clicked. */
+html:not([data-quiet-links="off"], [data-quiet-links="peek"]) :is(.docs-multi-linkbubble-bubble, .docs-linkbubble-bubble),
+html:not([data-quiet-links="off"], [data-quiet-links="peek"]) :is(.docs-multi-linkbubble-bubble, .docs-linkbubble-bubble) * {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

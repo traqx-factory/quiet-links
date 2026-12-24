@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Quiet Links for Google Sheets</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Quiet Links</h1>
+    <label><input type="checkbox" role="switch" id="hide" /> <span><b>Hide link pop-ups</b><small>In every Google Sheet you open</small></span></label>
+    <label><input type="checkbox" role="switch" id="click" /> <span><b><kbd id="key">Ctrl</kbd> + click opens the link</b><small>Turn off if you use it to select several cells</small></span></label>
+    <p>If a cell has several links, <span id="key2">Ctrl</span> + click shows the pop-up so you can choose.</p>
+    <footer>Not connected to Google. <a href="https://github.com/traqx-factory/quiet-links/issues" target="_blank" rel="noopener">Get help</a></footer>
+    <script src="popup.js"></script>
+  </body>
+</html>

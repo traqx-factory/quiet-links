@@ -1,4 +1,4 @@
-# Quiet Links for Google Sheets™
+# Quiet Links
 
 A browser extension that stops link preview pop-ups covering your cells in Google Sheets, while keeping the links usable. For Firefox, Edge and Chrome.
 

@@ -1,4 +1,4 @@
-# Privacy statement: Quiet Links for Google Sheets™
+# Privacy statement: Quiet Links
 
 Last updated: 24 December 2026
 
